@@ -1,13 +1,13 @@
 {
   "generator": "prox",
   "schema_version": 2,
-  "started_at_utc": "2026-12-25T16:36:39+00:00",
+  "started_at_utc": "2026-12-25T16:51:40+00:00",
   "collection_mode": "grabber",
   "country_database": {
     "source": "https://download.db-ip.com/free/dbip-country-lite-2026-12.csv.gz",
     "credit": "IP Geolocation by DB-IP"
   },
-  "discovered_candidates": 1211967,
+  "discovered_candidates": 1165411,
   "sources": [
     {
       "publisher": "ProxyScrape",
@@ -15,7 +15,7 @@
       "url": "https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/all/data.txt",
       "protocol": null,
       "format": "text",
-      "candidates": 2025,
+      "candidates": 2166,
       "status": "ok",
       "error": null
     },
@@ -35,7 +35,7 @@
       "url": "https://api.proxyscrape.com/v2/?request=getproxies&protocol=http&timeout=10000&country=all",
       "protocol": "http",
       "format": "text",
-      "candidates": 1324,
+      "candidates": 1288,
       "status": "ok",
       "error": null
     },
@@ -45,7 +45,7 @@
       "url": "https://api.proxyscrape.com/v2/?request=getproxies&protocol=socks4&timeout=10000&country=all",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 259,
+      "candidates": 260,
       "status": "ok",
       "error": null
     },
@@ -55,7 +55,7 @@
       "url": "https://api.proxyscrape.com/v2/?request=getproxies&protocol=socks5&timeout=10000&country=all",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 401,
+      "candidates": 437,
       "status": "ok",
       "error": null
     },
@@ -75,7 +75,7 @@
       "url": "https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/countries/us/data.txt",
       "protocol": null,
       "format": "text",
-      "candidates": 254,
+      "candidates": 252,
       "status": "ok",
       "error": null
     },
@@ -85,7 +85,7 @@
       "url": "https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/countries/nl/data.txt",
       "protocol": null,
       "format": "text",
-      "candidates": 25,
+      "candidates": 18,
       "status": "ok",
       "error": null
     },
@@ -95,7 +95,7 @@
       "url": "https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/countries/ru/data.txt",
       "protocol": null,
       "format": "text",
-      "candidates": 39,
+      "candidates": 43,
       "status": "ok",
       "error": null
     },
@@ -105,7 +105,7 @@
       "url": "https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/countries/jp/data.txt",
       "protocol": null,
       "format": "text",
-      "candidates": 21,
+      "candidates": 20,
       "status": "ok",
       "error": null
     },
@@ -115,7 +115,7 @@
       "url": "https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/countries/sg/data.txt",
       "protocol": null,
       "format": "text",
-      "candidates": 30,
+      "candidates": 18,
       "status": "ok",
       "error": null
     },
@@ -125,7 +125,7 @@
       "url": "https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/countries/in/data.txt",
       "protocol": null,
       "format": "text",
-      "candidates": 78,
+      "candidates": 90,
       "status": "ok",
       "error": null
     },
@@ -135,7 +135,7 @@
       "url": "https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/protocols/socks5/data.txt",
       "protocol": null,
       "format": "text",
-      "candidates": 475,
+      "candidates": 517,
       "status": "ok",
       "error": null
     },
@@ -145,7 +145,7 @@
       "url": "https://raw.githubusercontent.com/ProxyScrape/free-proxy-list/main/proxies/protocols/socks4/data.txt",
       "protocol": null,
       "format": "text",
-      "candidates": 287,
+      "candidates": 292,
       "status": "ok",
       "error": null
     },
@@ -275,7 +275,7 @@
       "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/all.txt",
       "protocol": null,
       "format": "text",
-      "candidates": 2270,
+      "candidates": 2866,
       "status": "ok",
       "error": null
     },
@@ -295,9 +295,9 @@
       "url": "https://raw.githubusercontent.com/stormsia/proxy-list/main/working_proxies.txt",
       "protocol": null,
       "format": "text",
-      "candidates": 508,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "TheSpeedX",
@@ -385,9 +385,9 @@
       "url": "https://raw.githubusercontent.com/vakhov/fresh-proxy-list/master/https.txt",
       "protocol": "https",
       "format": "text",
-      "candidates": 6,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "vakhov",
@@ -475,9 +475,9 @@
       "url": "https://raw.githubusercontent.com/Zaeem20/FREE_PROXIES_LIST/master/http.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 82,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "Zaeem20",
@@ -485,9 +485,9 @@
       "url": "https://raw.githubusercontent.com/Zaeem20/FREE_PROXIES_LIST/master/https.txt",
       "protocol": "https",
       "format": "text",
-      "candidates": 173,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "Zaeem20",
@@ -505,9 +505,9 @@
       "url": "https://raw.githubusercontent.com/Zaeem20/FREE_PROXIES_LIST/master/socks5.txt",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 63,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "KangProxy",
@@ -625,9 +625,9 @@
       "url": "https://raw.githubusercontent.com/jetkai/proxy-list/main/online-proxies/txt/proxies-socks5.txt",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 405,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "clarketm",
@@ -645,9 +645,9 @@
       "url": "https://raw.githubusercontent.com/r00tee/Proxy-List/main/Https.txt",
       "protocol": "https",
       "format": "text",
-      "candidates": 5019,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "r00tee",
@@ -765,7 +765,7 @@
       "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=http",
       "protocol": "http",
       "format": "text",
-      "candidates": 4204,
+      "candidates": 4176,
       "status": "ok",
       "error": null
     },
@@ -775,7 +775,7 @@
       "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=https",
       "protocol": "https",
       "format": "text",
-      "candidates": 4180,
+      "candidates": 4298,
       "status": "ok",
       "error": null
     },
@@ -785,7 +785,7 @@
       "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=socks4",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 815,
+      "candidates": 810,
       "status": "ok",
       "error": null
     },
@@ -795,7 +795,7 @@
       "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=socks5",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 426,
+      "candidates": 425,
       "status": "ok",
       "error": null
     },
@@ -805,7 +805,7 @@
       "url": "https://raw.githubusercontent.com/litportnet/free-proxy-list/live/proxies/http.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 2231,
+      "candidates": 2271,
       "status": "ok",
       "error": null
     },
@@ -815,7 +815,7 @@
       "url": "https://raw.githubusercontent.com/litportnet/free-proxy-list/live/proxies/socks4.txt",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 718,
+      "candidates": 776,
       "status": "ok",
       "error": null
     },
@@ -825,7 +825,7 @@
       "url": "https://raw.githubusercontent.com/litportnet/free-proxy-list/live/proxies/socks5.txt",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 425,
+      "candidates": 409,
       "status": "ok",
       "error": null
     },
@@ -855,7 +855,7 @@
       "url": "https://proxyspace.pro/http.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 4477,
+      "candidates": 4479,
       "status": "ok",
       "error": null
     },
@@ -875,7 +875,7 @@
       "url": "https://proxyspace.pro/socks4.txt",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 4624,
+      "candidates": 4643,
       "status": "ok",
       "error": null
     },
@@ -885,7 +885,7 @@
       "url": "https://proxyspace.pro/socks5.txt",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 9693,
+      "candidates": 9699,
       "status": "ok",
       "error": null
     },
@@ -915,7 +915,7 @@
       "url": "https://proxywing.com/api/free-proxy-list?format=txt&proxy_format=protocolipport",
       "protocol": null,
       "format": "text",
-      "candidates": 184,
+      "candidates": 182,
       "status": "ok",
       "error": null
     },
@@ -955,7 +955,7 @@
       "url": "https://api.proxyscraper.com/v1/http.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 279,
+      "candidates": 274,
       "status": "ok",
       "error": null
     },
@@ -965,7 +965,7 @@
       "url": "https://api.proxyscraper.com/v1/socks5.txt",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 32,
+      "candidates": 35,
       "status": "ok",
       "error": null
     },
@@ -1005,9 +1005,9 @@
       "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/https.txt",
       "protocol": "https",
       "format": "text",
-      "candidates": 47,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "Thordata",
@@ -1015,9 +1015,9 @@
       "url": "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/socks4.txt",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 118,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "Thordata",
@@ -1035,7 +1035,7 @@
       "url": "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/protocols/http/data.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 3283,
+      "candidates": 3309,
       "status": "ok",
       "error": null
     },
@@ -1045,9 +1045,9 @@
       "url": "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/protocols/https/data.txt",
       "protocol": "https",
       "format": "text",
-      "candidates": 3483,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "Free Proxy Health List",
@@ -1055,7 +1055,7 @@
       "url": "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/protocols/socks4/data.txt",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 967,
+      "candidates": 957,
       "status": "ok",
       "error": null
     },
@@ -1065,9 +1065,9 @@
       "url": "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/proxies/protocols/socks5/data.txt",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 778,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "Free Proxy Health List",
@@ -1075,7 +1075,7 @@
       "url": "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/http.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 3283,
+      "candidates": 3309,
       "status": "ok",
       "error": null
     },
@@ -1085,7 +1085,7 @@
       "url": "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/https.txt",
       "protocol": "https",
       "format": "text",
-      "candidates": 3483,
+      "candidates": 3699,
       "status": "ok",
       "error": null
     },
@@ -1095,7 +1095,7 @@
       "url": "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/socks5.txt",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 778,
+      "candidates": 720,
       "status": "ok",
       "error": null
     },
@@ -1105,7 +1105,7 @@
       "url": "https://raw.githubusercontent.com/xyzs996/free-proxy-health-list/main/socks4.txt",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 967,
+      "candidates": 957,
       "status": "ok",
       "error": null
     },
@@ -1305,7 +1305,7 @@
       "url": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/http.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 4223,
+      "candidates": 4131,
       "status": "ok",
       "error": null
     },
@@ -1325,7 +1325,7 @@
       "url": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 1044,
+      "candidates": 1010,
       "status": "ok",
       "error": null
     },
@@ -1335,7 +1335,7 @@
       "url": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/all-proxies.txt",
       "protocol": null,
       "format": "text",
-      "candidates": 5378,
+      "candidates": 5253,
       "status": "ok",
       "error": null
     },
@@ -1395,7 +1395,7 @@
       "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/http.txt",
       "protocol": "http",
       "format": "text-with-country",
-      "candidates": 116,
+      "candidates": 52,
       "status": "ok",
       "error": null
     },
@@ -1405,7 +1405,7 @@
       "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/https.txt",
       "protocol": "https",
       "format": "text-with-country",
-      "candidates": 1337,
+      "candidates": 3202,
       "status": "ok",
       "error": null
     },
@@ -1415,7 +1415,7 @@
       "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks4.txt",
       "protocol": "socks4",
       "format": "text-with-country",
-      "candidates": 172,
+      "candidates": 560,
       "status": "ok",
       "error": null
     },
@@ -1425,7 +1425,7 @@
       "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks5.txt",
       "protocol": "socks5",
       "format": "text-with-country",
-      "candidates": 70,
+      "candidates": 278,
       "status": "ok",
       "error": null
     },
@@ -1435,7 +1435,7 @@
       "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/connect.txt",
       "protocol": "http",
       "format": "text-with-country",
-      "candidates": 2058,
+      "candidates": 2875,
       "status": "ok",
       "error": null
     },
@@ -1445,7 +1445,7 @@
       "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/master/connect.txt",
       "protocol": "http",
       "format": "text-with-country",
-      "candidates": 2058,
+      "candidates": 2875,
       "status": "ok",
       "error": null
     },
@@ -1455,7 +1455,7 @@
       "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/master/https.txt",
       "protocol": "https",
       "format": "text-with-country",
-      "candidates": 1337,
+      "candidates": 3202,
       "status": "ok",
       "error": null
     },
@@ -1465,7 +1465,7 @@
       "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/master/socks5.txt",
       "protocol": "socks5",
       "format": "text-with-country",
-      "candidates": 70,
+      "candidates": 278,
       "status": "ok",
       "error": null
     },
@@ -1475,9 +1475,9 @@
       "url": "https://raw.githubusercontent.com/TuanMinPay/live-proxy/master/http.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 7787,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "TuanMinPay",
@@ -1575,7 +1575,7 @@
       "url": "https://raw.githubusercontent.com/dpangestuw/Free-PROXY/main/http_proxies.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 4784,
+      "candidates": 5144,
       "status": "ok",
       "error": null
     },
@@ -1585,7 +1585,7 @@
       "url": "https://raw.githubusercontent.com/dpangestuw/Free-PROXY/main/socks4_proxies.txt",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 2673,
+      "candidates": 2684,
       "status": "ok",
       "error": null
     },
@@ -1595,7 +1595,7 @@
       "url": "https://raw.githubusercontent.com/dpangestuw/Free-PROXY/main/socks5_proxies.txt",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 2374,
+      "candidates": 2379,
       "status": "ok",
       "error": null
     },
@@ -1605,7 +1605,7 @@
       "url": "https://raw.githubusercontent.com/dpangestuw/Free-Proxy/main/All_proxies.txt",
       "protocol": null,
       "format": "text",
-      "candidates": 9831,
+      "candidates": 10207,
       "status": "ok",
       "error": null
     },
@@ -1625,9 +1625,9 @@
       "url": "https://raw.githubusercontent.com/dinoz0rg/proxy-list/main/checked_proxies/socks4.txt",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 55,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "dinoz0rg",
@@ -1645,9 +1645,9 @@
       "url": "https://raw.githubusercontent.com/dinoz0rg/proxy-list/main/scraped_proxies/socks4.txt",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 106876,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "Tianndev",
@@ -1695,7 +1695,7 @@
       "url": "https://openproxylist.xyz/http.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 6984,
+      "candidates": 7082,
       "status": "ok",
       "error": null
     },
@@ -1705,7 +1705,7 @@
       "url": "https://openproxylist.xyz/https.txt",
       "protocol": "https",
       "format": "text",
-      "candidates": 6378,
+      "candidates": 6518,
       "status": "ok",
       "error": null
     },
@@ -1715,7 +1715,7 @@
       "url": "https://openproxylist.xyz/socks4.txt",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 4722,
+      "candidates": 4782,
       "status": "ok",
       "error": null
     },
@@ -1725,7 +1725,7 @@
       "url": "https://openproxylist.xyz/socks5.txt",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 10144,
+      "candidates": 10166,
       "status": "ok",
       "error": null
     },
@@ -1785,7 +1785,7 @@
       "url": "https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/http_all.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 1266,
+      "candidates": 1256,
       "status": "ok",
       "error": null
     },
@@ -1795,7 +1795,7 @@
       "url": "https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/socks4_all.txt",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 236,
+      "candidates": 254,
       "status": "ok",
       "error": null
     },
@@ -1805,7 +1805,7 @@
       "url": "https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/socks5_all.txt",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 395,
+      "candidates": 443,
       "status": "ok",
       "error": null
     },
@@ -1815,7 +1815,7 @@
       "url": "https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/http_transparent.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 1002,
+      "candidates": 1049,
       "status": "ok",
       "error": null
     },
@@ -1855,7 +1855,7 @@
       "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/http.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 6495,
+      "candidates": 6513,
       "status": "ok",
       "error": null
     },
@@ -1865,7 +1865,7 @@
       "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/https.txt",
       "protocol": "https",
       "format": "text",
-      "candidates": 6108,
+      "candidates": 6179,
       "status": "ok",
       "error": null
     },
@@ -1875,9 +1875,9 @@
       "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/socks4.txt",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 1299,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "vmheaven",
@@ -1885,7 +1885,7 @@
       "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/socks5.txt",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 1087,
+      "candidates": 1207,
       "status": "ok",
       "error": null
     },
@@ -1895,7 +1895,7 @@
       "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/allproxy.txt",
       "protocol": null,
       "format": "text",
-      "candidates": 14989,
+      "candidates": 15270,
       "status": "ok",
       "error": null
     },
@@ -1935,9 +1935,9 @@
       "url": "https://raw.githubusercontent.com/komutan234/Proxy-List-Free/main/proxies/http.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 2972,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "komutan234",
@@ -1975,7 +1975,7 @@
       "url": "https://raw.githubusercontent.com/6yyn/free-proxy-list/main/http.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 1359,
+      "candidates": 1441,
       "status": "ok",
       "error": null
     },
@@ -1985,9 +1985,9 @@
       "url": "https://raw.githubusercontent.com/6yyn/free-proxy-list/main/https.txt",
       "protocol": "https",
       "format": "text",
-      "candidates": 1167,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "Vadim287",
@@ -2005,9 +2005,9 @@
       "url": "https://raw.githubusercontent.com/Vadim287/free-proxy/main/proxies/socks4.txt",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 9,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "Vadim287",
@@ -2055,9 +2055,9 @@
       "url": "https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/unchecked/https-proxies.txt",
       "protocol": "https",
       "format": "text",
-      "candidates": 991,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "z3a4",
@@ -2065,9 +2065,9 @@
       "url": "https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/unchecked/socks5-proxies.txt",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 2207,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "z3a4",
@@ -2085,9 +2085,9 @@
       "url": "https://raw.githubusercontent.com/z3a4/free-proxy-list/main/proxies/unchecked/socks4-proxies.txt",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 2408,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "proxygenerator1",
@@ -2095,7 +2095,7 @@
       "url": "https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/main/Stable/http.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 778,
+      "candidates": 746,
       "status": "ok",
       "error": null
     },
@@ -2105,7 +2105,7 @@
       "url": "https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/main/Stable/https.txt",
       "protocol": "https",
       "format": "text",
-      "candidates": 1218,
+      "candidates": 1210,
       "status": "ok",
       "error": null
     },
@@ -2115,9 +2115,9 @@
       "url": "https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/main/Stable/socks4.txt",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 90,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "proxygenerator1",
@@ -2125,7 +2125,7 @@
       "url": "https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/main/Stable/socks5.txt",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 52,
+      "candidates": 46,
       "status": "ok",
       "error": null
     },
@@ -2135,9 +2135,9 @@
       "url": "https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/main/ForAnonymity/elite/http.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 682,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "proxygenerator1",
@@ -2145,7 +2145,7 @@
       "url": "https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/main/Unstable/http.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 630,
+      "candidates": 623,
       "status": "ok",
       "error": null
     },
@@ -2155,7 +2155,7 @@
       "url": "https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/main/ForAnonymity/elite/socks5.txt",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 111,
+      "candidates": 115,
       "status": "ok",
       "error": null
     },
@@ -2165,7 +2165,7 @@
       "url": "https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/main/ForAnonymity/elite/socks4.txt",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 201,
+      "candidates": 194,
       "status": "ok",
       "error": null
     },
@@ -2175,7 +2175,7 @@
       "url": "https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/main/Unstable/socks4.txt",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 121,
+      "candidates": 118,
       "status": "ok",
       "error": null
     },
@@ -2185,9 +2185,9 @@
       "url": "https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/main/Unstable/https.txt",
       "protocol": "https",
       "format": "text",
-      "candidates": 12,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "proxygenerator1",
@@ -2195,7 +2195,7 @@
       "url": "https://raw.githubusercontent.com/proxygenerator1/ProxyGenerator/main/ForAnonymity/elite/https.txt",
       "protocol": "https",
       "format": "text",
-      "candidates": 981,
+      "candidates": 983,
       "status": "ok",
       "error": null
     },
@@ -2445,7 +2445,7 @@
       "url": "https://proxycheck.app/api/v1/public-proxies/export?format=txt&limit=3000",
       "protocol": null,
       "format": "text",
-      "candidates": 475,
+      "candidates": 471,
       "status": "ok",
       "error": null
     },
@@ -2515,9 +2515,9 @@
       "url": "https://raw.githubusercontent.com/SoliSpirit/proxy-list/main/https.txt",
       "protocol": "https",
       "format": "text",
-      "candidates": 13318,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "SoliSpirit",
@@ -2687,7 +2687,7 @@
       "format": "text",
       "candidates": 0,
       "status": "download_error",
-      "error": "curl 22, HTTP 404"
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "Moleway",
@@ -2705,7 +2705,7 @@
       "url": "https://raw.githubusercontent.com/themiralay/Proxy-List-World/master/data.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 838,
+      "candidates": 922,
       "status": "ok",
       "error": null
     },
@@ -2725,7 +2725,7 @@
       "url": "https://hide.mn/en/proxy-list/",
       "protocol": null,
       "format": "table",
-      "candidates": 72,
+      "candidates": 74,
       "status": "ok",
       "error": null
     },
@@ -2835,9 +2835,9 @@
       "url": "https://raw.githubusercontent.com/BlacKSnowDot0/Proxy-Pulse/main/http.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 338,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "BlacKSnowDot0",
@@ -2845,9 +2845,9 @@
       "url": "https://raw.githubusercontent.com/BlacKSnowDot0/Proxy-Pulse/main/socks4.txt",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 177,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "BlacKSnowDot0",
@@ -2885,9 +2885,9 @@
       "url": "https://raw.githubusercontent.com/Ch4120N/Ch4120N-Proxy-List/master/proxies/socks5.txt",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 1328,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "Cheagjihvg",
@@ -2905,9 +2905,9 @@
       "url": "https://raw.githubusercontent.com/Cheagjihvg/simple-proxylist/main/socks4.txt",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 10557,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "Cheagjihvg",
@@ -2925,9 +2925,9 @@
       "url": "https://raw.githubusercontent.com/Ciara-12/PROXY-free/main/http.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 716,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "Ciara-12",
@@ -2945,9 +2945,9 @@
       "url": "https://raw.githubusercontent.com/Ciara-12/PROXY-free/main/socks5.txt",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 499,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "elliottophellia",
@@ -3035,9 +3035,9 @@
       "url": "https://raw.githubusercontent.com/fyvri/fresh-proxy-list/archive/storage/classic/socks5.txt",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 190104,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "gnxD3RfTT2WE",
@@ -3055,9 +3055,9 @@
       "url": "https://raw.githubusercontent.com/gnxD3RfTT2WE/bulk-socks-proxy-list/main/socks5.txt",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 500,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "gnxD3RfTT2WE",
@@ -3195,9 +3195,9 @@
       "url": "https://raw.githubusercontent.com/mauricegift/free-proxies/master/files/http.json",
       "protocol": "http",
       "format": "json",
-      "candidates": 1432,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "mauricegift",
@@ -3205,7 +3205,7 @@
       "url": "https://raw.githubusercontent.com/mauricegift/free-proxies/master/files/socks4.json",
       "protocol": "socks4",
       "format": "json",
-      "candidates": 400,
+      "candidates": 480,
       "status": "ok",
       "error": null
     },
@@ -3215,7 +3215,7 @@
       "url": "https://raw.githubusercontent.com/mauricegift/free-proxies/master/files/socks5.json",
       "protocol": "socks5",
       "format": "json",
-      "candidates": 224,
+      "candidates": 232,
       "status": "ok",
       "error": null
     },
@@ -3275,9 +3275,9 @@
       "url": "https://raw.githubusercontent.com/Riyoway/Proxies/master/all.txt",
       "protocol": null,
       "format": "text",
-      "candidates": 26796,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "shubhamshendre",
@@ -3415,9 +3415,9 @@
       "url": "https://raw.githubusercontent.com/wyattowalsh/proxywhirl/main/docs/proxy-lists/socks5.txt",
       "protocol": "socks5",
       "format": "text",
-      "candidates": 929,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "wyattowalsh",
@@ -3435,9 +3435,9 @@
       "url": "https://raw.githubusercontent.com/Access-At/proxy-list/main/http.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 589,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "afrcloud07",
@@ -3485,9 +3485,9 @@
       "url": "https://raw.githubusercontent.com/casa-ls/proxy-list/main/socks4",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 4539,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "casals-ar",
@@ -3545,9 +3545,9 @@
       "url": "https://raw.githubusercontent.com/EDT-Pages/Proxy-List/main/data/https.json",
       "protocol": "https",
       "format": "json",
-      "candidates": 1127,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "EDT-Pages",
@@ -3585,9 +3585,9 @@
       "url": "https://raw.githubusercontent.com/FifzzSENZE/Master-Proxy/master/proxies/socks4.txt",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 169090,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "FifzzSENZE",
@@ -3595,9 +3595,9 @@
       "url": "https://raw.githubusercontent.com/FifzzSENZE/Master-Proxy/master/proxies/https.txt",
       "protocol": "https",
       "format": "text",
-      "candidates": 56834,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "gitrecon1455",
@@ -3655,7 +3655,7 @@
       "url": "https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/http.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 3544,
+      "candidates": 4200,
       "status": "ok",
       "error": null
     },
@@ -3665,7 +3665,7 @@
       "url": "https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/socks4.txt",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 770,
+      "candidates": 811,
       "status": "ok",
       "error": null
     },
@@ -3695,9 +3695,9 @@
       "url": "https://raw.githubusercontent.com/kenzopanel/Free-Indonesia-Proxy/main/proxy.json",
       "protocol": "http",
       "format": "json",
-      "candidates": 49,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "KUTlime",
@@ -3725,9 +3725,9 @@
       "url": "https://raw.githubusercontent.com/lucasjustinudin/Free-HighQuality-Proxy-Socks/main/output/by_protocol/http.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 36,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "Mohammedcha",
@@ -3735,7 +3735,7 @@
       "url": "https://raw.githubusercontent.com/Mohammedcha/ProxRipper/main/full_proxies/https.txt",
       "protocol": "https",
       "format": "text",
-      "candidates": 57607,
+      "candidates": 58377,
       "status": "ok",
       "error": null
     },
@@ -3745,7 +3745,7 @@
       "url": "https://raw.githubusercontent.com/Mohammedcha/ProxRipper/main/full_proxies/http.txt",
       "protocol": "http",
       "format": "text",
-      "candidates": 149943,
+      "candidates": 150415,
       "status": "ok",
       "error": null
     },
@@ -3765,9 +3765,9 @@
       "url": "https://raw.githubusercontent.com/netafrcloud/ProxyList/main/proxyip.json",
       "protocol": "http",
       "format": "json",
-      "candidates": 965,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "nffluaefoanr",
@@ -3825,9 +3825,9 @@
       "url": "https://raw.githubusercontent.com/noarche/proxylist-socks5-sock4-exported-updates/main/socks4-online.txt",
       "protocol": "socks4",
       "format": "text",
-      "candidates": 267,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "noarche",
@@ -3965,9 +3965,9 @@
       "url": "https://raw.githubusercontent.com/zebbern/Proxy-Scraper/main/https.txt",
       "protocol": "https",
       "format": "text",
-      "candidates": 41883,
-      "status": "ok",
-      "error": null
+      "candidates": 0,
+      "status": "download_error",
+      "error": "curl 22, HTTP 503"
     },
     {
       "publisher": "zebbern",
@@ -4000,214 +4000,214 @@
       "error": null
     }
   ],
-  "finished_at_utc": "2026-12-25T16:38:03+00:00",
-  "collected_proxies": 1211967,
-  "distinct_endpoints": 647498,
+  "finished_at_utc": "2026-12-25T16:52:56+00:00",
+  "collected_proxies": 1165411,
+  "distinct_endpoints": 637413,
   "countries": {
-    "AD": 23,
-    "AE": 1715,
+    "AD": 22,
+    "AE": 1628,
     "AF": 239,
     "AG": 1,
-    "AL": 828,
-    "AM": 348,
-    "AO": 100,
+    "AL": 810,
+    "AM": 343,
+    "AO": 99,
     "AQ": 13,
-    "AR": 7144,
-    "AT": 1624,
-    "AU": 6243,
-    "AZ": 232,
+    "AR": 7030,
+    "AT": 1595,
+    "AU": 5675,
+    "AZ": 228,
     "BA": 357,
     "BB": 15,
-    "BD": 12810,
-    "BE": 679,
-    "BF": 51,
-    "BG": 1625,
-    "BH": 1078,
+    "BD": 12270,
+    "BE": 646,
+    "BF": 49,
+    "BG": 1592,
+    "BH": 1008,
     "BI": 58,
     "BJ": 60,
     "BM": 2,
     "BN": 7,
-    "BO": 498,
-    "BR": 22935,
+    "BO": 494,
+    "BR": 22289,
     "BS": 2,
     "BT": 32,
-    "BW": 201,
-    "BY": 247,
-    "BZ": 7235,
-    "CA": 50674,
-    "CD": 169,
+    "BW": 199,
+    "BY": 241,
+    "BZ": 7230,
+    "CA": 48086,
+    "CD": 167,
     "CG": 61,
-    "CH": 2033,
+    "CH": 1921,
     "CI": 64,
-    "CL": 2777,
+    "CL": 2718,
     "CM": 155,
-    "CN": 57882,
-    "CO": 10167,
-    "CR": 633,
+    "CN": 56115,
+    "CO": 9969,
+    "CR": 597,
     "CU": 22,
     "CV": 6,
-    "CW": 3240,
-    "CY": 2773,
-    "CZ": 2481,
-    "DE": 40968,
+    "CW": 3191,
+    "CY": 2754,
+    "CZ": 2441,
+    "DE": 39270,
     "DJ": 3,
-    "DK": 285,
-    "DO": 2915,
-    "DZ": 113,
-    "EC": 4493,
-    "EE": 2044,
-    "EG": 2817,
-    "ES": 6806,
-    "ET": 17,
-    "FI": 9461,
+    "DK": 272,
+    "DO": 2875,
+    "DZ": 107,
+    "EC": 4398,
+    "EE": 2007,
+    "EG": 2742,
+    "ES": 6369,
+    "ET": 16,
+    "FI": 9218,
     "FJ": 1,
-    "FR": 28373,
+    "FR": 27511,
     "GA": 16,
-    "GB": 62328,
+    "GB": 60549,
     "GD": 3,
-    "GE": 685,
+    "GE": 674,
     "GF": 1,
-    "GH": 279,
+    "GH": 271,
     "GM": 27,
-    "GN": 54,
+    "GN": 53,
     "GQ": 56,
-    "GR": 431,
-    "GT": 1010,
-    "GU": 8,
+    "GR": 415,
+    "GT": 993,
+    "GU": 7,
     "GW": 2,
     "GY": 3,
-    "HK": 14853,
-    "HN": 823,
-    "HR": 776,
+    "HK": 14125,
+    "HN": 805,
+    "HR": 744,
     "HT": 12,
-    "HU": 1145,
-    "ID": 63101,
-    "IE": 1683,
-    "IL": 2620,
+    "HU": 1122,
+    "ID": 61323,
+    "IE": 1489,
+    "IL": 2260,
     "IM": 1,
-    "IN": 22177,
-    "IQ": 1126,
-    "IR": 8142,
-    "IS": 64,
-    "IT": 4078,
+    "IN": 21555,
+    "IQ": 1118,
+    "IR": 8056,
+    "IS": 62,
+    "IT": 3895,
     "JM": 32,
     "JO": 15,
-    "JP": 12277,
-    "KE": 2693,
-    "KG": 429,
-    "KH": 6521,
+    "JP": 11184,
+    "KE": 2665,
+    "KG": 426,
+    "KH": 6449,
     "KM": 45,
     "KN": 1,
-    "KR": 15819,
+    "KR": 14987,
     "KW": 22,
     "KY": 1,
-    "KZ": 3767,
-    "LA": 61,
-    "LB": 390,
+    "KZ": 3720,
+    "LA": 59,
+    "LB": 374,
     "LC": 1,
-    "LK": 56,
+    "LK": 55,
     "LR": 7,
     "LS": 62,
-    "LT": 1449,
-    "LU": 97,
-    "LV": 744,
-    "LY": 998,
-    "MA": 671,
+    "LT": 1416,
+    "LU": 96,
+    "LV": 697,
+    "LY": 983,
+    "MA": 665,
     "MC": 3,
-    "MD": 602,
-    "ME": 244,
+    "MD": 595,
+    "ME": 237,
     "MF": 6,
     "MG": 628,
-    "MK": 162,
+    "MK": 161,
     "ML": 11,
-    "MM": 409,
-    "MN": 344,
-    "MO": 67,
+    "MM": 406,
+    "MN": 338,
+    "MO": 61,
     "MR": 2,
-    "MT": 152,
-    "MU": 253,
-    "MV": 70,
-    "MW": 188,
-    "MX": 9675,
-    "MY": 3782,
-    "MZ": 138,
-    "NA": 56,
+    "MT": 142,
+    "MU": 251,
+    "MV": 69,
+    "MW": 186,
+    "MX": 9216,
+    "MY": 3523,
+    "MZ": 136,
+    "NA": 55,
     "NC": 20,
-    "NE": 176,
-    "NG": 964,
-    "NI": 131,
-    "NL": 54102,
-    "NO": 723,
-    "NP": 1255,
+    "NE": 178,
+    "NG": 954,
+    "NI": 130,
+    "NL": 52143,
+    "NO": 712,
+    "NP": 1253,
     "NZ": 198,
-    "OM": 128,
-    "PA": 223,
-    "PE": 4124,
+    "OM": 124,
+    "PA": 222,
+    "PE": 4036,
     "PF": 2,
     "PG": 41,
-    "PH": 8389,
-    "PK": 2938,
-    "PL": 7227,
-    "PR": 334,
-    "PS": 556,
-    "PT": 323,
+    "PH": 8187,
+    "PK": 2913,
+    "PL": 7101,
+    "PR": 333,
+    "PS": 553,
+    "PT": 313,
     "PW": 1,
-    "PY": 811,
-    "QA": 279,
+    "PY": 798,
+    "QA": 266,
     "RE": 1,
-    "RO": 1835,
-    "RS": 1236,
-    "RU": 33358,
-    "RW": 83,
-    "SA": 564,
+    "RO": 1794,
+    "RS": 1207,
+    "RU": 32371,
+    "RW": 82,
+    "SA": 554,
     "SB": 25,
-    "SC": 965,
+    "SC": 962,
     "SD": 27,
-    "SE": 4758,
-    "SG": 21597,
-    "SI": 153,
-    "SK": 677,
+    "SE": 4510,
+    "SG": 20586,
+    "SI": 148,
+    "SK": 660,
     "SL": 23,
     "SM": 2,
     "SN": 32,
     "SO": 61,
-    "SR": 10,
+    "SR": 9,
     "SS": 19,
-    "SV": 79,
-    "SX": 29,
-    "SY": 1101,
+    "SV": 77,
+    "SX": 25,
+    "SY": 1062,
     "SZ": 25,
     "TC": 4,
     "TD": 11,
-    "TG": 30,
-    "TH": 22133,
-    "TJ": 30,
+    "TG": 29,
+    "TH": 21602,
+    "TJ": 29,
     "TL": 23,
     "TM": 14,
-    "TN": 71,
-    "TR": 27846,
+    "TN": 70,
+    "TR": 27049,
     "TT": 83,
-    "TV": 8,
-    "TW": 2252,
-    "TZ": 430,
-    "UA": 17885,
-    "UG": 210,
-    "US": 397317,
-    "UY": 193,
-    "UZ": 436,
+    "TV": 7,
+    "TW": 2195,
+    "TZ": 424,
+    "UA": 17456,
+    "UG": 205,
+    "US": 378312,
+    "UY": 185,
+    "UZ": 430,
     "VA": 3,
     "VC": 1,
-    "VE": 5400,
+    "VE": 5326,
     "VG": 1353,
     "VI": 3,
-    "VN": 29867,
+    "VN": 28934,
     "VU": 5,
     "WS": 8,
-    "XK": 285,
-    "YE": 1594,
+    "XK": 282,
+    "YE": 1486,
     "YT": 51,
-    "ZA": 8196,
+    "ZA": 7849,
     "ZM": 66,
-    "ZW": 265
+    "ZW": 261
   }
 }
