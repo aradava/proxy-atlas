@@ -652,14 +652,10 @@
     "publisher": "Tsprnay",
     "homepage": "https://github.com/Tsprnay/Proxy-lists",
     "feeds": [
-      {"url": "https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/http.txt", "protocol": "http"},
-      {"url": "https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/https.txt", "protocol": "https"},
-      {"url": "https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/socks4.txt", "protocol": "socks4"},
-      {"url": "https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/socks5.txt", "protocol": "socks5"},
-      {"url": "https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/sorted/socks5.txt", "protocol": "socks5"},
-      {"url": "https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/sorted/http.txt", "protocol": "http"},
-      {"url": "https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/sorted/socks4.txt", "protocol": "socks4"},
-      {"url": "https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/sorted/https.txt", "protocol": "https"}
+      {"url": "https://github-proxy-list.shawty.club/http.txt", "protocol": "http"},
+      {"url": "https://github-proxy-list.shawty.club/https.txt", "protocol": "https"},
+      {"url": "https://github-proxy-list.shawty.club/socks4.txt", "protocol": "socks4"},
+      {"url": "https://github-proxy-list.shawty.club/socks5.txt", "protocol": "socks5"}
     ]
   },
   {
